@@ -6,6 +6,7 @@ import { join } from 'path';
 import { typeOrmConfig } from './config/typeorm.config';
 import { UserModule } from './user/user.module';
 import { MessagesModule } from './messages/messages.module';
+import { EmployeeModule } from './employee/employee.module';
 
 @Module({
   imports: [
@@ -15,6 +16,7 @@ import { MessagesModule } from './messages/messages.module';
     ServeStaticModule.forRoot({
       rootPath: join(__dirname, '..', 'src'),
     }),
+    EmployeeModule,
   ],
 })
 export class AppModule {}
